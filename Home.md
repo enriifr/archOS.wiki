@@ -11,7 +11,7 @@ Here you will find all the info you need to make the best out of your archOS exp
 <tbody>
   <tr>
     <td class="tg-0pky">🛑</td>
-    <td class="tg-0pky">An exception here will trigger a System Crash</td>
+    <td class="tg-0pky">An exception here will trigger a System Crash or affect System integrity</td>
   </tr>
   <tr>
     <td class="tg-0pky">⚠️</td>
