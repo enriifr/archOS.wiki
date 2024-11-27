@@ -1,6 +1,6 @@
 <ins>Welcome to the Official **archOS User Manual**.</ins><br>
 Here you will find all the info you need to make the best out of your archOS experience. _**This guide is based on v0.8.92**_
-> All the screenshots found here were taken on a Windows 11 CMD. Font Size, Padding and Style may vary.<br>
+> All the screenshots found here were taken on a Windows 11 CMD. Font Size, Spacing and Style may vary.<br>
 
 ### Symbol Meanings
 <table class="tg"><thead>
